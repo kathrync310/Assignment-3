@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin sign in | Kathryn's Fantasy Library</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/login.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Kathryn's Fantasy Library</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Books</a>
+      </nav>
+    </header>
+    <main class="page-shell narrow-shell">
+      <section class="panel">
+        <p class="eyebrow">Collection management</p>
+        <h1>Admin sign in</h1>
+        <p>Sign in with the email and password created in Firebase Authentication.</p>
+        <form id="login-form" class="stack-form">
+          <label>Email
+            <input name="email" type="email" autocomplete="username" required>
+          </label>
+          <label>Password
+            <input name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <button type="submit">Sign in</button>
+        </form>
+        <p id="login-status" class="status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>

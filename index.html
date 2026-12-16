@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse a curated collection of fantasy books.">
+    <title>Fantasy Books</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/home.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Kathryn's Fantasy Library</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Books</a>
+        <a href="login.html">Admin sign in</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro">
+        <p class="eyebrow">A reading list for other worlds</p>
+        <h1>Fantasy Books</h1>
+        <p>Explore the books in our collection, discover their authors, and find your next adventure.</p>
+      </section>
+
+      <section aria-labelledby="collection-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The collection</p>
+            <h2 id="collection-heading">Browse the shelf</h2>
+          </div>
+          <label class="search-field">
+            <span class="visually-hidden">Search books</span>
+            <input id="book-search" type="search" placeholder="Search title, author, or genre">
+          </label>
+        </div>
+        <p id="books-status" class="status" role="status">Loading books...</p>
+        <div id="book-list" class="book-grid"></div>
+      </section>
+    </main>
+    <footer class="site-footer">A growing collection of fantasy reads.</footer>
+  </body>
+</html>

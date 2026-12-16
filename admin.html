@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin dashboard | Kathryn's Fantasy Library</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/admin.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Kathryn's Fantasy Library</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">View public site</a>
+        <button id="sign-out" class="button-link" type="button" hidden>Sign out</button>
+      </nav>
+    </header>
+    <main class="page-shell">
+      <section class="intro compact-intro">
+        <p class="eyebrow">Your collection</p>
+        <h1>Admin dashboard</h1>
+        <p>Manage book and author records. Image fields accept a URL; upload images to the repository separately.</p>
+      </section>
+      <p id="admin-status" class="status" role="status" aria-live="polite">Checking sign-in...</p>
+      <div id="dashboard" hidden>
+        <div class="tabs" role="tablist" aria-label="Manage collection">
+          <button id="books-tab" type="button" role="tab" aria-selected="true" aria-controls="books-panel">Books</button>
+          <button id="authors-tab" type="button" role="tab" aria-selected="false" aria-controls="authors-panel">Authors</button>
+        </div>
+
+        <section id="books-panel" class="management-panel" role="tabpanel" aria-labelledby="books-tab">
+          <div class="section-heading">
+            <div><p class="eyebrow">Catalog</p><h2>Books</h2></div>
+            <button id="add-book" type="button">Add book</button>
+          </div>
+          <div id="books-management-list" class="record-list"></div>
+        </section>
+
+        <section id="authors-panel" class="management-panel" role="tabpanel" aria-labelledby="authors-tab" hidden>
+          <div class="section-heading">
+            <div><p class="eyebrow">People behind the stories</p><h2>Authors</h2></div>
+            <button id="add-author" type="button">Add author</button>
+          </div>
+          <div id="authors-management-list" class="record-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <dialog id="record-dialog" class="record-dialog">
+      <form id="record-form" class="stack-form">
+        <div class="section-heading">
+          <div><p id="dialog-eyebrow" class="eyebrow">Collection record</p><h2 id="dialog-title">Add record</h2></div>
+          <button id="close-dialog" class="button-link" type="button">Close</button>
+        </div>
+        <div id="record-fields" class="form-grid"></div>
+        <p id="form-status" class="status" role="status" aria-live="polite"></p>
+        <div class="form-actions">
+          <button class="button-secondary" id="cancel-dialog" type="button">Cancel</button>
+          <button id="save-record" type="submit">Save record</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
